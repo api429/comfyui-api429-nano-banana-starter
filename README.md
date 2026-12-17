@@ -1,15 +1,27 @@
 # ComfyUI + API429 Nano Banana 2 & Nano Banana 3 Starter Pack (`POST /v1/images/generations`)
 
+## Try it offline
+
+Validate the bundled workflow before importing it into ComfyUI.
+
+```sh
+python3 -B verify_comfyui_workflow.py
+```
+
+![Excerpt from the offline run](offline-preview.png)
+
+[Open the guide](https://api429.com/nano-banana-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-api429-nano-banana-starter&utm_content=quickstart#comfyui)
+
 **Gemini и Nano Banana API для генерации картинок — API429** / **Gemini & Nano Banana Image Generation API — API429**
 
 Self-contained reference pack for running **`ComfyUI-API429`** (`comfyui-api429`) custom nodes and generating images with **`gemini-3.1-flash-image`** (Nano Banana 2) and **`gemini-nano-banana-3`** (Nano Banana 3) without downloading multi-gigabyte local model weights.
 
 ## Canonical Links & Documentation
 
-- **RU ComfyUI & Nano Banana API Guide:** [https://api429.com/nano-banana-api#comfyui](https://api429.com/nano-banana-api#comfyui)
-- **EN ComfyUI & Nano Banana API Guide:** [https://api429.com/en/nano-banana-api#comfyui](https://api429.com/en/nano-banana-api#comfyui)
-- **Image Generation API Hub:** [https://api429.com/image-api](https://api429.com/image-api)
-- **Nano Banana Pricing Comparison:** [https://api429.com/compare/nano-banana-pricing](https://api429.com/compare/nano-banana-pricing)
+- **RU ComfyUI & Nano Banana API Guide:** [https://api429.com/nano-banana-api#comfyui](https://api429.com/nano-banana-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-api429-nano-banana-starter&utm_content=guide#comfyui)
+- **EN ComfyUI & Nano Banana API Guide:** [https://api429.com/en/nano-banana-api#comfyui](https://api429.com/en/nano-banana-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-api429-nano-banana-starter&utm_content=guide#comfyui)
+- **Image Generation API Hub:** [https://api429.com/image-api](https://api429.com/image-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-api429-nano-banana-starter&utm_content=guide)
+- **Nano Banana Pricing Comparison:** [https://api429.com/compare/nano-banana-pricing](https://api429.com/compare/nano-banana-pricing?utm_source=github&utm_medium=readme&utm_campaign=comfyui-api429-nano-banana-starter&utm_content=guide)
 - **Comfy Registry Package:** [https://registry.comfy.org/publishers/api429/nodes/comfyui-api429](https://registry.comfy.org/publishers/api429/nodes/comfyui-api429)
 
 ---
